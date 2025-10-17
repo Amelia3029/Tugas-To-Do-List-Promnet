@@ -1,0 +1,114 @@
+/* Gaya dasar halaman */
+body {
+  background: linear-gradient(to right, hsl(196, 89%, 57%), #55d1f7);
+  font-family: Arial, sans-serif;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  min-height: 100vh;
+  margin: 0;
+}
+
+/* Judul halaman */
+h1 {
+  color: #2e7bcd;
+  margin-bottom: 20px;
+  text-shadow: 1px 1px 2px #ffc4d6;
+}
+
+/* Form */
+form {
+  background-color: white;
+  padding: 30px;
+  border-radius: 15px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+  width: 400px;
+  text-align: center;
+}
+
+/* Input teks */
+input {
+  width: 100%;
+  padding: 10px;
+  align-items: center;
+  border: 1px solid #8fe2f4;
+  border-radius: 5px;
+  margin-bottom: 5px;
+  outline: none;
+}
+
+/* Fokus input */
+input:focus {
+  border-color: hsl(207, 83%, 66%);
+}
+
+/* Tombol tambah */
+button {
+  background-color: hsl(201, 83%, 66%);
+  color: white;
+  padding: 10px 20px;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+/* Hover tombol */
+button:hover {
+  background-color: hsl(203, 82%, 59%);
+}
+
+/* Pesan error */
+#errorMessage {
+  color: red;
+  font-size: 12px;
+  display: block;
+  margin-bottom: 10px;
+}
+
+/* Daftar kegiatan */
+ul#todoList {
+  list-style: none;
+  padding: 0;
+  margin-top: 20px;
+  width: 300px;
+}
+
+ul#todoList li {
+  color: #333;
+  background-color: #ffe4ec;
+  margin: 8px 0;
+  padding: 8px;
+  border-radius: 5px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+/* Kegiatan yang sudah selesai */
+li.completed {
+  text-decoration: line-through;
+  color: #888;
+}
+
+/* Tombol hapus */
+.delete-btn {
+  background-color: hwb(195 45% 10%);
+  color: white;
+  border: none;
+  border-radius: 5px;
+  padding: 5px 8px;
+  cursor: pointer;
+}
+
+.delete-btn:hover {
+  background-color: #ef5350;
+}
+
+/* Kelas untuk validasi */
+.invalid {
+  border: 1px solid red;
+}
+
+.valid {
+  border: 1px solid #81c784;
+}
